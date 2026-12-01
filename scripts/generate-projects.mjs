@@ -41,6 +41,11 @@ const OVERRIDES = {
     description: "Site informativo sobre mercados, alimentação e dicas.",
     tag: "HTML · CSS",
   },
+  portfolio: {
+    title: "Portfólio — Bento Rocha",
+    description: "Portfólio profissional, currículo em 1 página A4 e registro de atividades (IFTO).",
+    tag: "HTML · CSS · JS",
+  },
 };
 
 function formatFolderName(name) {

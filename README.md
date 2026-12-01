@@ -19,6 +19,7 @@ projetos/
     ├── dutx/                   # dutX — Task Tracker (React + Vite + TypeScript)
     ├── gredes/                 # Home Page LIFTO / Gredes
     ├── jogo-sonic/             # Jogo estilo runner (HTML/CSS/JS)
+    ├── portfolio/              # Portfólio Profissional & Currículo (Bento Rocha)
     ├── projeto-001/            # OneBit — Landing Page
     └── projeto-002/            # Site Mercado — Alimentação e Dicas
 ```
@@ -34,6 +35,7 @@ projetos/
 | **dutX** | App de produtividade e tarefas (*Task Tracker*) | React + Vite + TS | [Abrir](https://bentoxr.github.io/projetos/front-end/dutx/) |
 | **Gredes (LIFTO)** | Home page LIFTO | HTML / CSS | [Abrir](https://bentoxr.github.io/projetos/front-end/gredes/) |
 | **Jogo Sonic** | Mini jogo runner no navegador | HTML / CSS / JS | [Abrir](https://bentoxr.github.io/projetos/front-end/jogo-sonic/) |
+| **Portfólio — Bento Rocha** | Portfólio profissional, currículo A4 e atividades IFTO | HTML / CSS / JS | [Abrir](https://bentoxr.github.io/projetos/front-end/portfolio/) |
 | **Projeto 001 (OneBit)** | Landing page institucional | HTML / CSS | [Abrir](https://bentoxr.github.io/projetos/front-end/projeto-001/) |
 | **Projeto 002 (Site Mercado)** | Site multi-páginas sobre mercados e alimentação | HTML / CSS | [Abrir](https://bentoxr.github.io/projetos/front-end/projeto-002/) |
 

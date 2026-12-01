@@ -35,6 +35,13 @@
     "tag": "HTML · CSS · JS"
   },
   {
+    "slug": "portfolio",
+    "href": "./front-end/portfolio/",
+    "title": "Portfólio — Bento Rocha",
+    "description": "Portfólio profissional, currículo em 1 página A4 e registro de atividades (IFTO).",
+    "tag": "HTML · CSS · JS"
+  },
+  {
     "slug": "projeto-001",
     "href": "./front-end/projeto-001/",
     "title": "Projeto 001 — OneBit",

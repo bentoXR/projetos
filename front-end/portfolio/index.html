@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfólio — Bento Rocha</title>
+  <meta
+    name="description"
+    content="Portfólio profissional e currículo de Bento Rocha — Técnico em Informática para Internet (IFTO), Desenvolvimento Web, Manutenção de T.I., Redes e Inteligência Artificial."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#conteudo-principal">Ir para o conteúdo principal</a>
+
+  <!-- Navbar fixa -->
+  <header class="topbar" role="banner">
+    <div class="container topbar-inner">
+      <a class="brand" href="#sobre" aria-label="Início — Bento Rocha">
+        <span class="brand-mark" aria-hidden="true">BR.</span>
+        <span class="brand-name">Bento Rocha</span>
+      </a>
+
+      <nav class="nav" aria-label="Navegação principal">
+        <a class="nav-link" href="#sobre">Sobre</a>
+        <a class="nav-link" href="#atividades">Projetos</a>
+        <a class="nav-link" href="#curriculo">Currículo</a>
+        <a class="nav-link" href="#pdi">PDI</a>
+        <a class="nav-link" href="#presenca-digital">Presença Digital</a>
+        <a class="nav-link" href="#pitch">Pitch</a>
+      </nav>
+
+      <div class="topbar-actions">
+        <button
+          type="button"
+          class="icon-btn"
+          id="theme-toggle"
+          aria-label="Alternar tema claro ou escuro"
+          title="Alternar tema"
+        >
+          <span class="theme-icon theme-icon-sun" aria-hidden="true">☀</span>
+          <span class="theme-icon theme-icon-moon" aria-hidden="true">☾</span>
+        </button>
+        <button type="button" class="btn btn-primary btn-sm" id="print-cv-btn">
+          Baixar / Imprimir CV (A4)
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="conteudo-principal" class="container main-content">
+    <!-- Mapa rápido da Atividade Avaliativa (6 Etapas · 80 pts) -->
+    <section class="activity-ribbon bento-card" aria-label="Mapa das 6 etapas da atividade avaliativa">
+      <div class="ribbon-head">
+        <span class="mono-tag">PROJETO DE VIDA · MUNDO DO TRABALHO · IFTO</span>
+        <span class="ribbon-score">Portfólio Profissional · 6 Etapas (80 pts)</span>
+      </div>
+      <div class="ribbon-pills">
+        <a class="step-pill" href="#etapa-1"><span>01</span> Apresentação <small>10 pts</small></a>
+        <a class="step-pill" href="#curriculo"><span>02</span> Currículo 1 pág. <small>15 pts</small></a>
+        <a class="step-pill" href="#pdi"><span>03</span> PDI <small>15 pts</small></a>
+        <a class="step-pill" href="#presenca-digital"><span>04</span> Presença Digital <small>10 pts</small></a>
+        <a class="step-pill" href="#atividades"><span>05</span> Atividades <small>15 pts</small></a>
+        <a class="step-pill" href="#pitch"><span>06</span> Vídeo Pitch <small>15 pts</small></a>
+      </div>
+    </section>
+
+    <!-- HERO + ETAPA 1: APRESENTAÇÃO PESSOAL -->
+    <section id="sobre" class="section-block" aria-labelledby="hero-title">
+      <div class="bento-grid">
+        <!-- Hero principal (8 cols) -->
+        <article class="bento-card col-span-8 hero-card">
+          <div class="status-badge">
+            <span class="status-dot" aria-hidden="true"></span>
+            Disponível para Estágio &amp; Oportunidades em T.I.
+          </div>
+          <h1 id="hero-title" class="hero-title">Bento Rocha</h1>
+          <p class="hero-subtitle">
+            Desenvolvimento Web · Manutenção de T.I. · Redes · Inteligência Artificial
+          </p>
+          <p class="hero-lead">
+            Estudante do 2º ano do Ensino Médio Integrado em Informática para Internet no IFTO Campus Palmas, com vivência profissional como Jovem Aprendiz no CRF-TO, prática em manutenção de computadores e construção de projetos digitais com I.A.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#atividades">Ver Projetos &amp; Evidências</a>
+            <a class="btn btn-secondary" href="#curriculo">Currículo em 1 Página</a>
+            <a
+              class="btn btn-ghost"
+              href="https://github.com/bentoXR"
+              target="_blank"
+              rel="noopener noreferrer"
+              data-config-href="github"
+            >
+              GitHub @bentoXR ↗
+            </a>
+          </div>
+        </article>
+
+        <!-- Card lateral de perfil rápido (4 cols) -->
+        <aside class="bento-card col-span-4 profile-card" aria-label="Resumo rápido do perfil">
+          <div class="profile-top">
+            <div class="avatar-box" aria-hidden="true">BR</div>
+            <div>
+              <p class="profile-handle">@bentoXR</p>
+              <p class="profile-role">Informática para Internet</p>
+            </div>
+          </div>
+          <dl class="quick-facts">
+            <div class="fact-row">
+              <dt>Cidade</dt>
+              <dd data-config="city">Palmas — TO</dd>
+            </div>
+            <div class="fact-row">
+              <dt>Formação</dt>
+              <dd>IFTO · 2º Ano EMI</dd>
+            </div>
+            <div class="fact-row">
+              <dt>Experiência</dt>
+              <dd>Ex-Jovem Aprendiz CRF-TO</dd>
+            </div>
+            <div class="fact-row">
+              <dt>Idioma</dt>
+              <dd>Inglês Intermediário (B1)</dd>
+            </div>
+            <div class="fact-row">
+              <dt>Contato</dt>
+              <dd>
+                <button type="button" class="copy-email-btn" id="copy-email-btn" title="Copiar e-mail">
+                  <span data-config="email">bento.rocha@exemplo.com</span>
+                  <span class="copy-badge" id="copy-feedback">Copiar</span>
+                </button>
+              </dd>
+            </div>
+          </dl>
+        </aside>
+
+        <!-- Etapa 1: Apresentação Pessoal (8 cols) -->
+        <article id="etapa-1" class="bento-card col-span-8 about-card">
+          <div class="card-header">
+            <span class="etapa-badge">Etapa 1 · Apresentação Pessoal · 10 pts</span>
+            <h2>Quem sou eu</h2>
+          </div>
+          <div class="prose">
+            <p>
+              Sou Bento Rocha, moro em Palmas (TO) e curso o 2º ano do Ensino Médio Integrado em Informática para Internet no IFTO Campus Palmas. Tenho afinidade natural com a área de tecnologia e gosto de unir prática técnica com boa comunicação: atuo com manutenção geral de computadores, estudo Redes de Computadores e desenvolvo projetos web enquanto utilizo Inteligência Artificial desde o início da popularização dessas ferramentas. Também já vivi o ambiente profissional de perto como Jovem Aprendiz no Conselho Regional de Farmácia do Tocantins (CRF-TO), onde desenvolvi disciplina, organização documental e responsabilidade com prazos e processos.
+            </p>
+            <p>
+              Acredito que tecnologia só faz sentido quando resolve problemas reais com clareza e qualidade. Por isso, valorizo o pensamento crítico, a revisão cuidadosa de tudo o que produzo e a capacidade de explicar temas técnicos de forma simples — algo que coloco em prática tanto em projetos digitais quanto em apresentações e materiais educativos. O que me motiva a construir meu futuro é continuar evoluindo na área de T.I., conquistar novas oportunidades práticas no mercado e transformar conhecimento em soluções úteis para pessoas e equipes.
+            </p>
+          </div>
+        </article>
+
+        <!-- Diferenciais & Soft Skills (4 cols) -->
+        <aside class="bento-card col-span-4 skills-highlight-card" aria-label="Diferenciais e Soft Skills">
+          <div class="card-header">
+            <span class="mono-tag">DIFERENCIAIS</span>
+            <h2>Qualidades &amp; Soft Skills</h2>
+          </div>
+          <ul class="strength-list">
+            <li>
+              <strong>Oratória &amp; Didática</strong>
+              <span>Facilidade para falar em público e traduzir tecnologia para qualquer pessoa.</span>
+            </li>
+            <li>
+              <strong>Aprendizado Rápido</strong>
+              <span>Perfil autodidata focado em testar, construir e resolver na prática.</span>
+            </li>
+            <li>
+              <strong>Pensamento Crítico &amp; Qualidade</strong>
+              <span>Validação criteriosa de código, processos e respostas geradas por I.A.</span>
+            </li>
+            <li>
+              <strong>Organização Profissional</strong>
+              <span>Experiência real com rotinas administrativas, planilhas e digitalização.</span>
+            </li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ETAPA 5: REGISTRO DAS ATIVIDADES DESENVOLVIDAS & PROJETOS -->
+    <section id="atividades" class="section-block" aria-labelledby="atividades-title">
+      <div class="section-heading">
+        <div>
+          <span class="etapa-badge">Etapa 5 · Registro das Atividades Desenvolvidas · 15 pts</span>
+          <h2 id="atividades-title">Projetos &amp; Evidências Práticas</h2>
+        </div>
+        <p class="section-desc">
+          5 evidências reais entre aplicações web publicadas, material didático, engenharia de deploy e vivência profissional em T.I. e rotinas administrativas.
+        </p>
+      </div>
+
+      <div class="bento-grid">
+        <!-- Evidência 1: Poker Room (6 cols) -->
+        <article class="bento-card col-span-6 project-card">
+          <div class="project-preview preview-poker" aria-hidden="true">
+            <svg viewBox="0 0 360 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect width="360" height="150" rx="12" fill="url(#pg1)" />
+              <ellipse cx="180" cy="80" rx="130" ry="48" stroke="#34d399" stroke-opacity="0.45" stroke-width="2" fill="#064e3b" fill-opacity="0.55" />
+              <rect x="115" y="48" width="38" height="54" rx="6" fill="#f8fafc" />
+              <rect x="161" y="42" width="38" height="54" rx="6" fill="#f8fafc" />
+              <rect x="207" y="48" width="38" height="54" rx="6" fill="#f8fafc" />
+              <text x="126" y="79" fill="#0f172a" font-size="18" font-weight="700" font-family="Space Grotesk, sans-serif">A♠</text>
+              <text x="172" y="73" fill="#e11d48" font-size="18" font-weight="700" font-family="Space Grotesk, sans-serif">K♥</text>
+              <text x="218" y="79" fill="#0f172a" font-size="18" font-weight="700" font-family="Space Grotesk, sans-serif">Q♣</text>
+              <defs>
+                <linearGradient id="pg1" x1="0" y1="0" x2="360" y2="150" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#0b1320" />
+                  <stop offset="1" stop-color="#0a2824" />
+                </linearGradient>
+              </defs>
+            </svg>
+          </div>
+          <div class="project-body">
+            <div class="project-meta">
+              <span class="mono-tag">EVIDÊNCIA 01 · PROJETO WEB / PWA</span>
+              <span class="tech-pill">HTML · CSS · JS ES Modules</span>
+            </div>
+            <h3>Poker Room — Mesa Multiplayer Online</h3>
+            <p class="project-summary">
+              Aplicação web instalável (PWA) com Poker Texas Hold'em online, Blackjack 21 e modo para mesa presencial, sem dinheiro real.
+            </p>
+            <div class="evidence-details">
+              <p><strong>O que foi feito:</strong> Desenvolvimento da interface responsiva, lógica de cartas, 6 temas visuais, suporte a 3 idiomas e integração em tempo real com apoio estratégico de I.A.</p>
+              <p><strong>O que aprendi:</strong> Organização modular em JavaScript puro, validação de regras de negócio, testes de usabilidade no celular/PC e controle de qualidade ao trabalhar com I.A.</p>
+            </div>
+            <div class="project-links">
+              <a class="btn btn-primary btn-sm" href="https://bentoxr.github.io/poker-room/" target="_blank" rel="noopener noreferrer">Abrir ao vivo ↗</a>
+              <a class="btn btn-ghost btn-sm" href="https://github.com/bentoXR/poker-room" target="_blank" rel="noopener noreferrer">Repositório GitHub</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Evidência 2: Curso de IA (6 cols) -->
+        <article class="bento-card col-span-6 project-card">
+          <div class="project-preview preview-ia" aria-hidden="true">
+            <svg viewBox="0 0 360 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect width="360" height="150" rx="12" fill="url(#pg2)" />
+              <rect x="26" y="24" width="308" height="10" rx="5" fill="#1e293b" />
+              <rect x="26" y="24" width="185" height="10" rx="5" fill="#fde047" />
+              <rect x="26" y="50" width="94" height="72" rx="10" fill="#1e3a8a" stroke="#7dd3fc" stroke-opacity="0.5" />
+              <rect x="133" y="50" width="94" height="72" rx="10" fill="#1e3a8a" stroke="#fde047" stroke-opacity="0.8" />
+              <rect x="240" y="50" width="94" height="72" rx="10" fill="#1e3a8a" stroke="#7dd3fc" stroke-opacity="0.5" />
+              <text x="45" y="91" fill="#f8fafc" font-size="13" font-weight="700" font-family="Space Grotesk, sans-serif">01 Entender</text>
+              <text x="155" y="91" fill="#fde047" font-size="13" font-weight="700" font-family="Space Grotesk, sans-serif">03 Pedir</text>
+              <text x="259" y="91" fill="#f8fafc" font-size="13" font-weight="700" font-family="Space Grotesk, sans-serif">04 Criar</text>
+              <defs>
+                <linearGradient id="pg2" x1="0" y1="0" x2="360" y2="150" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#0a1f5c" />
+                  <stop offset="1" stop-color="#1e1b4b" />
+                </linearGradient>
+              </defs>
+            </svg>
+          </div>
+          <div class="project-body">
+            <div class="project-meta">
+              <span class="mono-tag">EVIDÊNCIA 02 · DIDÁTICA &amp; I.A.</span>
+              <span class="tech-pill">HTML · CSS · JS</span>
+            </div>
+            <h3>Curso de IA — "Inteligência Artificial na Prática"</h3>
+            <p class="project-summary">
+              Apresentação web interativa de um mini-curso prático voltado para estudantes, dividida em 5 módulos progressivos.
+            </p>
+            <div class="evidence-details">
+              <p><strong>O que foi feito:</strong> Roteirização didática (Entender, Usar, Pedir, Criar agentes de prompt e Estudar) e construção dos slides interativos em HTML/CSS/JS com navegação por teclado.</p>
+              <p><strong>O que aprendi:</strong> Como estruturar explicações técnicas de forma acessível, unir oratória com apoio visual limpo e incentivar o pensamento crítico no uso de I.A.</p>
+            </div>
+            <div class="project-links">
+              <a class="btn btn-primary btn-sm" href="https://bentoxr.github.io/projetos/front-end/curso-de-ia/" target="_blank" rel="noopener noreferrer">Abrir ao vivo ↗</a>
+              <a class="btn btn-ghost btn-sm" href="https://github.com/bentoXR/projetos/tree/main/front-end/curso-de-ia" target="_blank" rel="noopener noreferrer">Ver Código</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Evidência 3: Vitrine Unificada (4 cols) -->
+        <article class="bento-card col-span-4 project-card compact-card">
+          <div class="project-body">
+            <div class="project-meta">
+              <span class="mono-tag">EVIDÊNCIA 03 · DEPLOY &amp; GIT</span>
+              <span class="tech-pill">GitHub Actions · Node.js</span>
+            </div>
+            <h3>Vitrine Unificada (`bentoXR/projetos`)</h3>
+            <div class="evidence-details">
+              <p><strong>O que foi feito:</strong> Repositório centralizado para hospedar projetos front-end e escolares no GitHub Pages com geração automática do catálogo JSON e deploy contínuo.</p>
+              <p><strong>O que aprendi:</strong> Versionamento com Git, automação de publicação e organização de múltiplos projetos em produção.</p>
+            </div>
+            <div class="project-links">
+              <a class="btn btn-secondary btn-sm" href="https://bentoxr.github.io/projetos/" target="_blank" rel="noopener noreferrer">Vitrine ↗</a>
+              <a class="btn btn-ghost btn-sm" href="https://github.com/bentoXR/projetos" target="_blank" rel="noopener noreferrer">GitHub</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Evidência 4: Jovem Aprendiz CRF-TO (4 cols) -->
+        <article class="bento-card col-span-4 project-card compact-card">
+          <div class="project-body">
+            <div class="project-meta">
+              <span class="mono-tag">EVIDÊNCIA 04 · EXPERIÊNCIA REAL</span>
+              <span class="tech-pill">Palmas — TO</span>
+            </div>
+            <h3>Jovem Aprendiz — CRF-TO</h3>
+            <div class="evidence-details">
+              <p><strong>O que foi feito:</strong> Atuação no Conselho Regional de Farmácia do Tocantins com rotinas administrativas, organização de documentos, controle em planilhas e digitalização de processos.</p>
+              <p><strong>O que aprendi:</strong> Postura profissional, atenção aos detalhes, sigilo no tratamento de documentos e agilidade em rotinas de escritório.</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- Evidência 5: Manutenção de TI & Redes (4 cols) -->
+        <article class="bento-card col-span-4 project-card compact-card">
+          <div class="project-body">
+            <div class="project-meta">
+              <span class="mono-tag">EVIDÊNCIA 05 · HARDWARE &amp; REDES</span>
+              <span class="tech-pill">Prática Técnica · IFTO</span>
+            </div>
+            <h3>Manutenção Geral de T.I. &amp; Redes</h3>
+            <div class="evidence-details">
+              <p><strong>O que foi feito:</strong> Diagnóstico de falhas de hardware e software, formatação, limpeza preventiva, configuração de sistemas e estudos contínuos em Redes de Computadores.</p>
+              <p><strong>O que aprendi:</strong> Raciocínio lógico para isolar problemas técnicos, cuidado com equipamentos e base sólida para atuar em suporte e infraestrutura.</p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ETAPA 2: CURRÍCULO SIMPLIFICADO (1 PÁGINA A4) -->
+    <section id="curriculo" class="section-block" aria-labelledby="curriculo-title">
+      <div class="section-heading no-print">
+        <div>
+          <span class="etapa-badge">Etapa 2 · Currículo Simplificado (1 Página) · 15 pts</span>
+          <h2 id="curriculo-title">Currículo Profissional</h2>
+        </div>
+        <div class="cv-toolbar">
+          <button type="button" class="btn btn-primary btn-sm" id="print-cv-btn-2">
+            Imprimir / Salvar Currículo em PDF (1 pág. A4)
+          </button>
+        </div>
+      </div>
+
+      <article id="curriculo-folha" class="cv-sheet bento-card" aria-label="Currículo simplificado de 1 página">
+        <header class="cv-header">
+          <div>
+            <h3 class="cv-name" data-config="name">Bento Rocha</h3>
+            <p class="cv-headline">Estudante de Informática para Internet · T.I., Desenvolvimento Web, Redes &amp; I.A.</p>
+          </div>
+          <ul class="cv-contact-list">
+            <li><strong>Cidade:</strong> <span data-config="city">Palmas — TO</span></li>
+            <li><strong>E-mail:</strong> <span data-config="email">bento.rocha@exemplo.com</span></li>
+            <li><strong>Telefone:</strong> <span data-config="phone">(63) 9XXXX-XXXX</span></li>
+            <li>
+              <strong>GitHub:</strong>
+              <a href="https://github.com/bentoXR" target="_blank" rel="noopener noreferrer" data-config-href="github">
+                github.com/bentoXR
+              </a>
+            </li>
+          </ul>
+        </header>
+
+        <div class="cv-grid">
+          <div class="cv-main">
+            <section class="cv-section">
+              <h4>Objetivo Profissional</h4>
+              <p>
+                Atuar em estágio, programa de Jovem Aprendiz ou oportunidade inicial na área de Tecnologia da Informação, contribuindo com conhecimentos práticos em manutenção geral de T.I., redes de computadores, desenvolvimento web e uso estratégico de Inteligência Artificial, somados à minha experiência administrativa anterior e facilidade de comunicação.
+              </p>
+            </section>
+
+            <section class="cv-section">
+              <h4>Experiência Profissional &amp; Prática</h4>
+              <div class="cv-item">
+                <div class="cv-item-head">
+                  <strong>Jovem Aprendiz — Conselho Regional de Farmácia do Tocantins (CRF-TO)</strong>
+                  <span>Palmas — TO</span>
+                </div>
+                <ul>
+                  <li>Execução de rotinas administrativas, organização e conferência de documentos internos.</li>
+                  <li>Alimentação e atualização de planilhas de controle e digitalização de processos.</li>
+                </ul>
+              </div>
+
+              <div class="cv-item">
+                <div class="cv-item-head">
+                  <strong>Manutenção Geral de T.I. &amp; Suporte Técnico (Atuação Prática)</strong>
+                  <span>Autônomo</span>
+                </div>
+                <ul>
+                  <li>Diagnóstico de hardware e software, limpeza preventiva, formatação e configuração de sistemas.</li>
+                  <li>Apoio técnico para usuários e aplicação de fundamentos de redes de computadores.</li>
+                </ul>
+              </div>
+
+              <div class="cv-item">
+                <div class="cv-item-head">
+                  <strong>Desenvolvimento Web &amp; Projetos Educacionais com I.A.</strong>
+                  <span>GitHub (@bentoXR)</span>
+                </div>
+                <ul>
+                  <li>Criação do <em>Poker Room</em> (app web/PWA multiplayer em HTML, CSS e JS ES Modules).</li>
+                  <li>Elaboração do mini-curso interativo <em>"Inteligência Artificial na Prática"</em> para estudantes.</li>
+                </ul>
+              </div>
+            </section>
+
+            <section class="cv-section">
+              <h4>Formação Acadêmica</h4>
+              <div class="cv-item">
+                <div class="cv-item-head">
+                  <strong>Ensino Médio Integrado ao Técnico em Informática para Internet</strong>
+                  <span>Em curso (2º ano)</span>
+                </div>
+                <p class="cv-sub">Instituto Federal do Tocantins (IFTO) — Campus Palmas</p>
+              </div>
+            </section>
+          </div>
+
+          <aside class="cv-side">
+            <section class="cv-section">
+              <h4>Hard Skills (Técnicas)</h4>
+              <ul class="cv-tag-list">
+                <li>Manutenção de Computadores (Hardware &amp; Software)</li>
+                <li>Suporte Técnico &amp; Diagnóstico de T.I.</li>
+                <li>Fundamentos de Redes de Computadores</li>
+                <li>Desenvolvimento Web (HTML5, CSS3, JavaScript, TypeScript)</li>
+                <li>Inteligência Artificial Aplicada (Prompts, Fluxos e Validação)</li>
+                <li>Git, GitHub e GitHub Pages</li>
+                <li>Planilhas, Digitalização e Rotinas Administrativas</li>
+              </ul>
+            </section>
+
+            <section class="cv-section">
+              <h4>Soft Skills (Comportamentais)</h4>
+              <ul class="cv-tag-list">
+                <li>Comunicação clara e ótima oratória</li>
+                <li>Didática para explicar tecnologia</li>
+                <li>Aprendizado rápido e perfil autodidata</li>
+                <li>Pensamento crítico e foco em qualidade</li>
+                <li>Organização e responsabilidade</li>
+              </ul>
+            </section>
+
+            <section class="cv-section">
+              <h4>Idiomas</h4>
+              <p><strong>Inglês — Intermediário (B1)</strong><br />Leitura técnica de documentação e comunicação funcional.</p>
+            </section>
+          </aside>
+        </div>
+      </article>
+    </section>
+
+    <!-- ETAPA 3: PLANO DE DESENVOLVIMENTO PESSOAL (PDI) -->
+    <section id="pdi" class="section-block" aria-labelledby="pdi-title">
+      <div class="section-heading">
+        <div>
+          <span class="etapa-badge">Etapa 3 · Plano de Desenvolvimento Pessoal (PDI) · 15 pts</span>
+          <h2 id="pdi-title">Metas de Estudo &amp; Carreira</h2>
+        </div>
+        <p class="section-desc">
+          Planejamento realista conectando o Ensino Médio Integrado no IFTO, evolução técnica e entrada no mercado de T.I.
+        </p>
+      </div>
+
+      <div class="bento-grid">
+        <article class="bento-card col-span-4 pdi-card">
+          <div class="pdi-period">CURTO PRAZO · ATÉ O FIM DO ANO</div>
+          <h3>Consolidar Base Técnica e Portfólio</h3>
+          <div class="pdi-block">
+            <strong>Meta</strong>
+            <p>Concluir o 2º ano do EMI no IFTO com ótimo desempenho e manter o portfólio profissional atualizado.</p>
+          </div>
+          <div class="pdi-block">
+            <strong>Habilidades a desenvolver</strong>
+            <p>Aprofundamento em Redes de Computadores, JavaScript moderno e revisão rigorosa de entregas com I.A.</p>
+          </div>
+          <div class="pdi-block">
+            <strong>Passos práticos</strong>
+            <p>Publicar novos projetos no GitHub, praticar resolução de problemas reais de manutenção e ler documentação técnica em inglês.</p>
+          </div>
+        </article>
+
+        <article class="bento-card col-span-4 pdi-card">
+          <div class="pdi-period">MÉDIO PRAZO · FIM DO EMI / VESTIBULAR</div>
+          <h3>Formação Técnica, Estágio e Graduação</h3>
+          <div class="pdi-block">
+            <strong>Meta</strong>
+            <p>Concluir o Técnico em Informática para Internet no IFTO, conquistar um estágio em T.I. e ingressar na graduação (Sistemas para Internet, Ciência da Computação ou Redes).</p>
+          </div>
+          <div class="pdi-block">
+            <strong>Habilidades a desenvolver</strong>
+            <p>Inglês B1 → B2, trabalho em equipe técnica e preparação para ENEM/vestibulares.</p>
+          </div>
+          <div class="pdi-block">
+            <strong>Passos práticos</strong>
+            <p>Manter rotina de estudos para provas, candidatar-me a vagas de estágio em Palmas e participar de projetos práticos no IFTO.</p>
+          </div>
+        </article>
+
+        <article class="bento-card col-span-4 pdi-card">
+          <div class="pdi-period">LONGO PRAZO · DAQUI A 5 ANOS</div>
+          <h3>Atuação Consolidada em T.I. &amp; I.A.</h3>
+          <div class="pdi-block">
+            <strong>Meta</strong>
+            <p>Atuar de forma consolidada na área de tecnologia, unindo desenvolvimento web, infraestrutura/redes e uso estratégico de I.A.</p>
+          </div>
+          <div class="pdi-block">
+            <strong>Habilidades a desenvolver</strong>
+            <p>Arquitetura de aplicações web, liderança técnica e comunicação voltada para negócios e ensino.</p>
+          </div>
+          <div class="pdi-block">
+            <strong>Passos práticos</strong>
+            <p>Avançar na faculdade, acumular experiência real em empresas/projetos e compartilhar conhecimento técnico com outros estudantes.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ETAPA 4: REFLEXÃO SOBRE PRESENÇA DIGITAL -->
+    <section id="presenca-digital" class="section-block" aria-labelledby="presenca-title">
+      <div class="section-heading">
+        <div>
+          <span class="etapa-badge">Etapa 4 · Reflexão sobre Presença Digital · 10 pts</span>
+          <h2 id="presenca-title">Reputação Online, Ética &amp; Segurança</h2>
+        </div>
+      </div>
+
+      <div class="bento-grid">
+        <article class="bento-card col-span-8 reflection-card">
+          <div class="prose reflection-prose">
+            <p>
+              Na era digital, aquilo que publicamos, curtimos e compartilhamos nas redes sociais funciona como uma extensão pública da nossa identidade. Antes mesmo de uma entrevista de estágio ou de uma seleção acadêmica, recrutadores e instituições costumam pesquisar o nome do candidato na internet. Comentários impulsivos, desinformação ou falta de cuidado com a própria imagem podem fechar portas, enquanto uma postura coerente, respeitosa e construtiva fortalece a credibilidade pessoal desde o Ensino Médio.
+            </p>
+            <p>
+              Cuidar da presença digital começa pela segurança e pela privacidade. É fundamental utilizar senhas fortes e únicas, ativar a autenticação em dois fatores (2FA) e nunca expor dados sensíveis em perfis abertos — como CPF, endereço completo ou documentos pessoais. Além disso, a etiqueta na internet (netiqueta) exige empatia e responsabilidade: saber discordar com argumentos, evitar ataques pessoais, dar crédito ao trabalho de outras pessoas e verificar informações antes de repassá-las.
+            </p>
+            <p>
+              Mais do que apenas evitar erros, podemos usar plataformas digitais de forma estratégica a favor da nossa carreira. Manter um GitHub organizado com projetos reais, construir um portfólio online bem estruturado e utilizar redes profissionais como o LinkedIn para compartilhar aprendizados e conquistas transforma a internet em uma vitrine positiva. Assim, a presença digital deixa de ser um risco e passa a ser uma prova concreta de competência, ética e preparo profissional.
+            </p>
+          </div>
+        </article>
+
+        <aside class="bento-card col-span-4 practices-card" aria-label="Boas práticas de presença digital">
+          <div class="card-header">
+            <span class="mono-tag">BOAS PRÁTICAS</span>
+            <h3>Pilares que Aplico</h3>
+          </div>
+          <ul class="practice-list">
+            <li>
+              <strong>Segurança &amp; 2FA</strong>
+              <span>Senhas únicas, verificação em duas etapas e atenção a links suspeitos.</span>
+            </li>
+            <li>
+              <strong>Privacidade de Dados</strong>
+              <span>Sem CPF ou endereço completo em currículos e páginas públicas.</span>
+            </li>
+            <li>
+              <strong>Netiqueta &amp; Senso Crítico</strong>
+              <span>Comunicação respeitosa e checagem de informações antes de compartilhar.</span>
+            </li>
+            <li>
+              <strong>Vitrine Profissional</strong>
+              <span>Uso ativo do GitHub, portfólio web e LinkedIn para mostrar entregas reais.</span>
+            </li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ETAPA 6: VÍDEO DE APRESENTAÇÃO PROFISSIONAL (PITCH) -->
+    <section id="pitch" class="section-block" aria-labelledby="pitch-title">
+      <div class="section-heading">
+        <div>
+          <span class="etapa-badge">Etapa 6 · Vídeo de Apresentação Profissional (Pitch) · 15 pts</span>
+          <h2 id="pitch-title">Vídeo Pitch (1 a 2 minutos)</h2>
+        </div>
+      </div>
+
+      <div class="bento-grid">
+        <article class="bento-card col-span-7 pitch-player-card" id="pitch-container">
+          <!-- Preenchido dinamicamente por app.js com base em PROFILE_CONFIG.pitchVideoUrl -->
+        </article>
+
+        <aside class="bento-card col-span-5 pitch-script-card">
+          <div class="card-header">
+            <span class="mono-tag">ESTRUTURA DO PITCH · ~1 MIN 30 S</span>
+            <h3>Roteiro Cronometrado</h3>
+          </div>
+          <ol class="pitch-timeline">
+            <li><span>0:00 – 0:15</span> <strong>Abertura:</strong> Nome, 2º ano do EMI em Informática para Internet no IFTO Campus Palmas e objetivo.</li>
+            <li><span>0:15 – 0:40</span> <strong>Quem sou &amp; Diferenciais:</strong> T.I., manutenção, redes, web, I.A. com qualidade e ótima comunicação.</li>
+            <li><span>0:40 – 1:10</span> <strong>Conquistas reais:</strong> Jovem Aprendiz no CRF-TO, Poker Room e mini-curso prático de I.A.</li>
+            <li><span>1:10 – 1:30</span> <strong>Futuro &amp; Fechamento:</strong> Busca por estágio/oportunidade em T.I. e convite para ver o portfólio.</li>
+          </ol>
+
+          <button type="button" class="btn btn-secondary btn-sm" id="toggle-script-btn" aria-expanded="false">
+            Ler fala completa na tela
+          </button>
+
+          <div class="full-script" id="full-script-box" hidden>
+            <p>
+              “Olá! Meu nome é Bento Rocha, tenho [sua idade] anos e sou estudante do 2º ano do Ensino Médio Integrado em Informática para Internet no IFTO Campus Palmas.
+            </p>
+            <p>
+              Desde cedo me identifiquei com a tecnologia — hoje atuo na prática com manutenção geral de computadores, estudo Redes de Computadores, desenvolvo projetos web e trabalho com Inteligência Artificial desde o início da área, sempre com foco em qualidade e pensamento crítico. Além da parte técnica, tenho facilidade para me comunicar em público e explicar tecnologia de forma simples e didática.
+            </p>
+            <p>
+              Um passo importante da minha trajetória foi trabalhar como Jovem Aprendiz no Conselho Regional de Farmácia do Tocantins (CRF-TO), onde aprendi organização, responsabilidade e rotinas administrativas. Na área de projetos, destaco o Poker Room — um app web completo que publiquei no GitHub — e um mini-curso interativo de Inteligência Artificial que criei para estudantes.
+            </p>
+            <p>
+              Agora busco uma oportunidade de estágio ou atuação inicial em T.I. para continuar evoluindo na prática, somar com a equipe e construir minha carreira rumo à graduação em tecnologia. Obrigado por assistir — todos os meus projetos e meu currículo estão aqui no portfólio!”
+            </p>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer no-print">
+    <div class="container footer-inner">
+      <p>
+        <strong>Bento Rocha</strong> · Palmas — TO · IFTO Campus Palmas
+      </p>
+      <div class="footer-links">
+        <a href="../../">← Voltar à Vitrine de Projetos</a>
+        <a href="https://github.com/bentoXR" target="_blank" rel="noopener noreferrer" data-config-href="github">GitHub</a>
+        <a href="#sobre">Topo ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./app.js"></script>
+</body>
+</html>
