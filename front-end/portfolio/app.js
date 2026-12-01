@@ -12,7 +12,8 @@ const PROFILE_CONFIG = {
   phone: "(63) 9XXXX-XXXX",         // Opcional: troque pelo seu telefone/WhatsApp
   github: "https://github.com/bentoXR",
   linkedin: "",                     // Opcional: cole sua URL do LinkedIn se desejar
-  pitchVideoUrl: "",                // Cole aqui o link do YouTube ("Não listado") ou Google Drive
+  pitchVideoUrl: "./video/pitch-bento.mp4",
+  pitchPosterUrl: "./img/pitch-poster.jpg",
 };
 
 function applyProfileConfig() {
@@ -35,24 +36,28 @@ function resolveVideoEmbed(rawUrl) {
   const url = (rawUrl || "").trim();
   if (!url) return null;
 
+  if (/\.(mp4|webm|ogg)(\?.*)?$/i.test(url)) {
+    return { type: "native", directUrl: url };
+  }
+
   try {
     const parsed = new URL(url);
     const host = parsed.hostname.replace(/^www\./, "");
 
     if (host === "youtu.be") {
       const id = parsed.pathname.slice(1).split("/")[0];
-      if (id) return { embedUrl: `https://www.youtube.com/embed/${id}`, directUrl: url };
+      if (id) return { type: "embed", embedUrl: `https://www.youtube.com/embed/${id}`, directUrl: url };
     }
 
     if (host === "youtube.com" || host === "m.youtube.com") {
       if (parsed.pathname.startsWith("/shorts/")) {
         const id = parsed.pathname.split("/")[2];
-        if (id) return { embedUrl: `https://www.youtube.com/embed/${id}`, directUrl: url };
+        if (id) return { type: "embed", embedUrl: `https://www.youtube.com/embed/${id}`, directUrl: url };
       }
       const id = parsed.searchParams.get("v");
-      if (id) return { embedUrl: `https://www.youtube.com/embed/${id}`, directUrl: url };
+      if (id) return { type: "embed", embedUrl: `https://www.youtube.com/embed/${id}`, directUrl: url };
       if (parsed.pathname.startsWith("/embed/")) {
-        return { embedUrl: url, directUrl: url };
+        return { type: "embed", embedUrl: url, directUrl: url };
       }
     }
 
@@ -60,13 +65,14 @@ function resolveVideoEmbed(rawUrl) {
       const match = parsed.pathname.match(/\/file\/d\/([^/]+)/);
       if (match && match[1]) {
         return {
+          type: "embed",
           embedUrl: `https://drive.google.com/file/d/${match[1]}/preview`,
           directUrl: url,
         };
       }
     }
 
-    return { embedUrl: null, directUrl: url };
+    return { type: "link", embedUrl: null, directUrl: url };
   } catch {
     return null;
   }
@@ -77,6 +83,36 @@ function renderPitchSection() {
   if (!container) return;
 
   const video = resolveVideoEmbed(PROFILE_CONFIG.pitchVideoUrl);
+
+  if (video && video.type === "native") {
+    const posterAttr = PROFILE_CONFIG.pitchPosterUrl ? ` poster="${PROFILE_CONFIG.pitchPosterUrl}"` : "";
+    container.innerHTML = `
+      <div class="pitch-player-head">
+        <h3>Vídeo de Apresentação — Bento Rocha</h3>
+        <span class="evidence-tech">MP4 · 720p · Acesso Público</span>
+      </div>
+      <div class="pitch-video-stage">
+        <video
+          class="pitch-video-el"
+          controls
+          playsinline
+          preload="metadata"${posterAttr}
+        >
+          <source src="${video.directUrl}" type="video/mp4" />
+          Seu navegador não suporta reprodução de vídeo HTML5.
+        </video>
+      </div>
+      <div class="evidence-links">
+        <a class="btn btn-primary btn-sm" href="${video.directUrl}" target="_blank" rel="noopener noreferrer">
+          Abrir vídeo em nova aba ↗
+        </a>
+        <a class="btn btn-outline btn-sm" href="${video.directUrl}" download="Pitch_Bento_Rocha_IFTO.mp4">
+          Baixar MP4
+        </a>
+      </div>
+    `;
+    return;
+  }
 
   if (video && video.embedUrl) {
     container.innerHTML = `

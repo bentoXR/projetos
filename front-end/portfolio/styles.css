@@ -993,6 +993,34 @@ img {
   gap: 14px;
 }
 
+.pitch-player-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.pitch-video-stage {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: var(--surface-subtle);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 16px;
+}
+
+.pitch-video-el {
+  width: 100%;
+  max-width: 300px;
+  aspect-ratio: 9 / 16;
+  border-radius: 12px;
+  background: #0f172a;
+  box-shadow: var(--shadow-md);
+  display: block;
+}
+
 .pitch-embed-wrap {
   position: relative;
   width: 100%;
