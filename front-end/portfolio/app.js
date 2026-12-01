@@ -80,10 +80,7 @@ function renderPitchSection() {
 
   if (video && video.embedUrl) {
     container.innerHTML = `
-      <div class="card-header">
-        <span class="mono-tag">APRESENTAÇÃO EM VÍDEO · 1 A 2 MINUTOS</span>
-        <h3>Pitch Profissional — Bento Rocha</h3>
-      </div>
+      <h3>Vídeo de Apresentação — Bento Rocha</h3>
       <div class="pitch-embed-wrap">
         <iframe
           src="${video.embedUrl}"
@@ -92,9 +89,9 @@ function renderPitchSection() {
           allowfullscreen
         ></iframe>
       </div>
-      <div class="project-links">
+      <div class="evidence-links">
         <a class="btn btn-primary btn-sm" href="${video.directUrl}" target="_blank" rel="noopener noreferrer">
-          Assistir em nova aba ↗
+          Abrir vídeo em nova aba ↗
         </a>
       </div>
     `;
@@ -104,12 +101,9 @@ function renderPitchSection() {
   if (video && video.directUrl) {
     container.innerHTML = `
       <div class="pitch-placeholder">
-        <div>
-          <span class="mono-tag">VÍDEO PITCH PUBLICADO</span>
-          <h3>Apresentação Profissional — Bento Rocha</h3>
-          <p>Clique abaixo para assistir ao vídeo de apresentação pessoal (1 a 2 minutos).</p>
-        </div>
-        <div class="project-links">
+        <h3>Vídeo Pitch Publicado</h3>
+        <p>Clique no botão abaixo para assistir à apresentação profissional (1 a 2 minutos).</p>
+        <div class="evidence-links">
           <a class="btn btn-primary btn-sm" href="${video.directUrl}" target="_blank" rel="noopener noreferrer">
             Assistir ao Vídeo Pitch ↗
           </a>
@@ -121,18 +115,15 @@ function renderPitchSection() {
 
   container.innerHTML = `
     <div class="pitch-placeholder">
-      <div>
-        <span class="mono-tag">ESPAÇO PRONTO PARA O VÍDEO PITCH</span>
-        <h3>Vídeo em Gravação (1 a 2 minutos)</h3>
-        <p>
-          Assim que gravar e subir o vídeo (YouTube como <strong>Não listado</strong> ou Google Drive), cole o link em
-          <code>pitchVideoUrl</code> no arquivo <code>app.js</code> para ativar o player automaticamente aqui.
-        </p>
-      </div>
+      <h3>Espaço Pronto para o Vídeo Pitch (1 a 2 minutos)</h3>
+      <p>
+        Após gravar e hospedar o vídeo no YouTube (<strong>Não listado</strong>), Google Drive ou Canva, cole o link em
+        <code>pitchVideoUrl</code> no arquivo <code>app.js</code> para o player aparecer automaticamente aqui.
+      </p>
       <ul class="pitch-checklist">
-        <li>Duração ideal: entre <strong>1 min e 2 min</strong> com áudio e imagem nítidos.</li>
-        <li>Apresentar nome, 2º ano EMI (IFTO), qualidades, conquistas (CRF-TO, Poker Room, Curso de I.A.) e objetivo futuro.</li>
-        <li>Testar o link em uma <strong>aba anônima</strong> antes da entrega para garantir acesso sem pedir permissão.</li>
+        <li><strong>Conteúdo obrigatório:</strong> nome, ano/série (2º ano EMI — IFTO), principais qualidades, conquistas (CRF-TO, Poker Room, Curso de I.A.) e o que busca para o futuro.</li>
+        <li><strong>Duração:</strong> respeitar o intervalo de <strong>1 a 2 minutos</strong> com postura segura e áudio nítido.</li>
+        <li><strong>Verificação:</strong> testar o link em uma <strong>aba anônima</strong> para garantir que o professor consiga assistir sem pedir permissão.</li>
       </ul>
     </div>
   `;
@@ -140,25 +131,28 @@ function renderPitchSection() {
 
 function setupThemeToggle() {
   const root = document.documentElement;
-  const toggleBtn = document.getElementById("theme-toggle");
-  const savedTheme = localStorage.getItem("portfolio-theme");
+  const savedTheme = localStorage.getItem("portfolio-theme-v2");
 
-  if (savedTheme === "light" || savedTheme === "dark") {
+  if (savedTheme === "dark" || savedTheme === "light") {
     root.setAttribute("data-theme", savedTheme);
+  } else {
+    root.setAttribute("data-theme", "light");
   }
 
-  if (!toggleBtn) return;
-
-  toggleBtn.addEventListener("click", () => {
-    const current = root.getAttribute("data-theme") === "light" ? "light" : "dark";
-    const next = current === "dark" ? "light" : "dark";
-    root.setAttribute("data-theme", next);
-    localStorage.setItem("portfolio-theme", next);
+  ["theme-toggle", "theme-toggle-mobile"].forEach((id) => {
+    const btn = document.getElementById(id);
+    if (!btn) return;
+    btn.addEventListener("click", () => {
+      const current = root.getAttribute("data-theme") === "dark" ? "dark" : "light";
+      const next = current === "light" ? "dark" : "light";
+      root.setAttribute("data-theme", next);
+      localStorage.setItem("portfolio-theme-v2", next);
+    });
   });
 }
 
 function setupPrintButtons() {
-  ["print-cv-btn", "print-cv-btn-2"].forEach((id) => {
+  ["print-cv-btn", "print-cv-btn-2", "print-cv-btn-mobile"].forEach((id) => {
     const btn = document.getElementById(id);
     if (btn) {
       btn.addEventListener("click", () => window.print());
@@ -194,23 +188,19 @@ function setupScriptToggle() {
     if (isHidden) {
       box.removeAttribute("hidden");
       btn.setAttribute("aria-expanded", "true");
-      btn.textContent = "Ocultar fala completa";
+      btn.textContent = "Ocultar texto completo";
     } else {
       box.setAttribute("hidden", "");
       btn.setAttribute("aria-expanded", "false");
-      btn.textContent = "Ler fala completa na tela";
+      btn.textContent = "Ver texto completo da fala";
     }
   });
 }
 
 function setupActiveNavHighlight() {
   const navLinks = Array.from(document.querySelectorAll(".nav-link"));
-  const sections = navLinks
-    .map((link) => {
-      const id = link.getAttribute("href")?.slice(1);
-      return id ? document.getElementById(id) : null;
-    })
-    .filter(Boolean);
+  const stageIds = ["etapa-1", "etapa-2", "etapa-3", "etapa-4", "etapa-5", "etapa-6"];
+  const sections = stageIds.map((id) => document.getElementById(id)).filter(Boolean);
 
   if (!("IntersectionObserver" in window) || sections.length === 0) return;
 
@@ -218,13 +208,13 @@ function setupActiveNavHighlight() {
     (entries) => {
       for (const entry of entries) {
         if (!entry.isIntersecting) continue;
-        const activeId = `#${entry.target.id}`;
+        const activeHref = `#${entry.target.id}`;
         navLinks.forEach((link) => {
-          link.classList.toggle("is-active", link.getAttribute("href") === activeId);
+          link.classList.toggle("is-active", link.getAttribute("href") === activeHref);
         });
       }
     },
-    { rootMargin: "-30% 0px -55% 0px", threshold: 0.01 }
+    { rootMargin: "-20% 0px -60% 0px", threshold: 0.01 }
   );
 
   sections.forEach((sec) => observer.observe(sec));
