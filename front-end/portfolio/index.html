@@ -26,7 +26,7 @@
         <img src="./img/foto-bento.jpg" alt="Foto de Bento Rocha" class="mobile-avatar" />
         <div>
           <strong>Bento Rocha</strong>
-          <span>Portfólio Profissional · IFTO</span>
+          <span>Informática para Internet · IFTO</span>
         </div>
       </div>
       <div class="mobile-actions">
@@ -37,13 +37,13 @@
         <button type="button" class="btn btn-primary btn-xs" id="print-cv-btn-mobile">Currículo PDF</button>
       </div>
     </div>
-    <nav class="mobile-nav" aria-label="Navegação pelas 6 etapas">
-      <a class="nav-link" href="#etapa-1">1. Apresentação</a>
-      <a class="nav-link" href="#etapa-2">2. Currículo</a>
-      <a class="nav-link" href="#etapa-3">3. PDI</a>
-      <a class="nav-link" href="#etapa-4">4. Presença Digital</a>
-      <a class="nav-link" href="#etapa-5">5. Atividades</a>
-      <a class="nav-link" href="#etapa-6">6. Vídeo Pitch</a>
+    <nav class="mobile-nav" aria-label="Navegação do portfólio">
+      <a class="nav-link" href="#sobre">Sobre mim</a>
+      <a class="nav-link" href="#curriculo">Currículo</a>
+      <a class="nav-link" href="#pdi">Metas (PDI)</a>
+      <a class="nav-link" href="#presenca-digital">Presença Digital</a>
+      <a class="nav-link" href="#projetos">Projetos</a>
+      <a class="nav-link" href="#pitch">Vídeo Pitch</a>
     </nav>
   </header>
 
@@ -63,37 +63,25 @@
         <p class="sidebar-location" data-config="city">Palmas — TO</p>
       </div>
 
-      <nav class="sidebar-nav" aria-label="Etapas do Portfólio Profissional">
-        <p class="sidebar-label">Etapas do Portfólio (80 pts)</p>
-        <a class="nav-link is-active" href="#etapa-1">
-          <span class="nav-num">01</span>
-          <span class="nav-text">Apresentação Pessoal</span>
-          <span class="nav-pts">10 pts</span>
+      <nav class="sidebar-nav" aria-label="Seções do portfólio">
+        <p class="sidebar-label">Navegação</p>
+        <a class="nav-link is-active" href="#sobre">
+          <span class="nav-text">Sobre mim</span>
         </a>
-        <a class="nav-link" href="#etapa-2">
-          <span class="nav-num">02</span>
-          <span class="nav-text">Currículo Simplificado</span>
-          <span class="nav-pts">15 pts</span>
+        <a class="nav-link" href="#curriculo">
+          <span class="nav-text">Currículo</span>
         </a>
-        <a class="nav-link" href="#etapa-3">
-          <span class="nav-num">03</span>
-          <span class="nav-text">PDI (Metas)</span>
-          <span class="nav-pts">15 pts</span>
+        <a class="nav-link" href="#pdi">
+          <span class="nav-text">Plano de Carreira (PDI)</span>
         </a>
-        <a class="nav-link" href="#etapa-4">
-          <span class="nav-num">04</span>
+        <a class="nav-link" href="#presenca-digital">
           <span class="nav-text">Presença Digital</span>
-          <span class="nav-pts">10 pts</span>
         </a>
-        <a class="nav-link" href="#etapa-5">
-          <span class="nav-num">05</span>
-          <span class="nav-text">Registro de Atividades</span>
-          <span class="nav-pts">15 pts</span>
+        <a class="nav-link" href="#projetos">
+          <span class="nav-text">Projetos &amp; Experiências</span>
         </a>
-        <a class="nav-link" href="#etapa-6">
-          <span class="nav-num">06</span>
-          <span class="nav-text">Vídeo Pitch</span>
-          <span class="nav-pts">15 pts</span>
+        <a class="nav-link" href="#pitch">
+          <span class="nav-text">Apresentação em Vídeo</span>
         </a>
       </nav>
 
@@ -122,7 +110,7 @@
 
     <!-- Conteúdo Principal -->
     <main id="conteudo-principal" class="main-column">
-      <!-- Cabeçalho Profissional + Identificação da Atividade -->
+      <!-- Cabeçalho Profissional -->
       <section class="hero-panel card no-print" aria-labelledby="titulo-principal">
         <div class="hero-top">
           <img
@@ -133,14 +121,14 @@
             height="124"
           />
           <div class="hero-intro">
-            <p class="eyebrow">Portfólio Profissional do Futuro · Ensino Médio</p>
+            <p class="eyebrow">Portfólio Profissional · Tecnologia da Informação</p>
             <h1 id="titulo-principal">Bento Rocha</h1>
             <p class="hero-subtitle">
               Desenvolvimento Web · Manutenção Geral de T.I. · Redes · Inteligência Artificial
             </p>
             <div class="hero-buttons">
-              <a class="btn btn-primary btn-sm" href="#etapa-2">Ver Currículo (1 Página)</a>
-              <a class="btn btn-outline btn-sm" href="#etapa-5">Ver Projetos e Evidências</a>
+              <a class="btn btn-primary btn-sm" href="#curriculo">Ver Currículo (1 Página)</a>
+              <a class="btn btn-outline btn-sm" href="#projetos">Ver Projetos e Experiências</a>
               <button type="button" class="btn btn-ghost btn-sm" id="copy-email-btn">
                 <span data-config="email">bento.rocha@exemplo.com</span>
                 <span class="copy-tag" id="copy-feedback">Copiar</span>
@@ -149,39 +137,37 @@
           </div>
         </div>
 
-        <dl class="school-meta" aria-label="Identificação institucional da atividade">
+        <dl class="school-meta" aria-label="Resumo do perfil">
           <div>
             <dt>Instituição</dt>
-            <dd>IFTO — Campus Palmas (Palmas — TO)</dd>
+            <dd>IFTO — Campus Palmas</dd>
           </div>
           <div>
-            <dt>Curso / Série</dt>
-            <dd>2º Ano · EMI em Informática para Internet</dd>
+            <dt>Formação</dt>
+            <dd>2º Ano · EMI Informática para Internet</dd>
           </div>
           <div>
-            <dt>Disciplina / Itinerário</dt>
-            <dd>Projeto de Vida / Mundo do Trabalho</dd>
+            <dt>Experiência</dt>
+            <dd>Ex-Jovem Aprendiz CRF-TO &amp; T.I.</dd>
           </div>
           <div>
-            <dt>Estrutura da Entrega</dt>
-            <dd>6 Etapas Obrigatórias · Valor: 80 pontos</dd>
+            <dt>Idioma</dt>
+            <dd>Inglês Intermediário (B1)</dd>
           </div>
         </dl>
       </section>
 
       <!-- =====================================================
-           ETAPA 1: APRESENTAÇÃO PESSOAL (10 PONTOS)
+           APRESENTAÇÃO PESSOAL
            ===================================================== -->
-      <section id="etapa-1" class="stage-section no-print" aria-labelledby="h-etapa-1">
+      <section id="sobre" class="stage-section no-print" aria-labelledby="h-sobre">
         <header class="stage-header">
           <div class="stage-title-group">
-            <span class="stage-number">Etapa 1</span>
             <div>
-              <h2 id="h-etapa-1">Apresentação Pessoal</h2>
-              <p class="stage-subtitle">Quem sou eu, interesses, valores, áreas de afinidade e motivação para o futuro</p>
+              <h2 id="h-sobre">Sobre mim</h2>
+              <p class="stage-subtitle">Minha trajetória, áreas de afinidade, valores e motivação profissional</p>
             </div>
           </div>
-          <span class="points-badge">10 pontos</span>
         </header>
 
         <article class="card readable-card">
@@ -216,19 +202,17 @@
       </section>
 
       <!-- =====================================================
-           ETAPA 2: CURRÍCULO SIMPLIFICADO (15 PONTOS)
+           CURRÍCULO
            ===================================================== -->
-      <section id="etapa-2" class="stage-section" aria-labelledby="h-etapa-2">
+      <section id="curriculo" class="stage-section" aria-labelledby="h-curriculo">
         <header class="stage-header no-print">
           <div class="stage-title-group">
-            <span class="stage-number">Etapa 2</span>
             <div>
-              <h2 id="h-etapa-2">Currículo Simplificado</h2>
-              <p class="stage-subtitle">Modelo objetivo de 1 página voltado para estágio, Jovem Aprendiz ou oportunidade inicial em T.I.</p>
+              <h2 id="h-curriculo">Currículo</h2>
+              <p class="stage-subtitle">Resumo profissional objetivo em 1 página, pronto para estágio, Jovem Aprendiz ou oportunidade em T.I.</p>
             </div>
           </div>
           <div class="stage-header-right">
-            <span class="points-badge">15 pontos</span>
             <button type="button" class="btn btn-primary btn-sm" id="print-cv-btn-2">
               Baixar / Imprimir PDF (1 pág. A4)
             </button>
@@ -359,18 +343,16 @@
       </section>
 
       <!-- =====================================================
-           ETAPA 3: PLANO DE DESENVOLVIMENTO PESSOAL – PDI (15 PONTOS)
+           PLANO DE DESENVOLVIMENTO PESSOAL (PDI)
            ===================================================== -->
-      <section id="etapa-3" class="stage-section no-print" aria-labelledby="h-etapa-3">
+      <section id="pdi" class="stage-section no-print" aria-labelledby="h-pdi">
         <header class="stage-header">
           <div class="stage-title-group">
-            <span class="stage-number">Etapa 3</span>
             <div>
-              <h2 id="h-etapa-3">Plano de Desenvolvimento Pessoal (PDI)</h2>
-              <p class="stage-subtitle">Metas de estudo e carreira para curto, médio e longo prazo com habilidades e passos práticos</p>
+              <h2 id="h-pdi">Plano de Desenvolvimento (PDI)</h2>
+              <p class="stage-subtitle">Metas de estudo e carreira para curto, médio e longo prazo</p>
             </div>
           </div>
-          <span class="points-badge">15 pontos</span>
         </header>
 
         <div class="pdi-stack">
@@ -461,18 +443,16 @@
       </section>
 
       <!-- =====================================================
-           ETAPA 4: REFLEXÃO SOBRE PRESENÇA DIGITAL (10 PONTOS)
+           PRESENÇA DIGITAL
            ===================================================== -->
-      <section id="etapa-4" class="stage-section no-print" aria-labelledby="h-etapa-4">
+      <section id="presenca-digital" class="stage-section no-print" aria-labelledby="h-presenca">
         <header class="stage-header">
           <div class="stage-title-group">
-            <span class="stage-number">Etapa 4</span>
             <div>
-              <h2 id="h-etapa-4">Reflexão sobre Presença Digital</h2>
-              <p class="stage-subtitle">Impacto das redes sociais nas oportunidades, segurança digital, etiqueta online e imagem profissional</p>
+              <h2 id="h-presenca">Presença Digital</h2>
+              <p class="stage-subtitle">Como cuido da minha reputação online, segurança digital e ética nas redes</p>
             </div>
           </div>
-          <span class="points-badge">10 pontos</span>
         </header>
 
         <article class="card readable-card">
@@ -490,15 +470,15 @@
 
           <div class="practice-strip">
             <div class="practice-box">
-              <strong>1. Segurança Digital</strong>
+              <strong>Segurança Digital</strong>
               <span>Senhas únicas, autenticação em dois fatores (2FA) e proteção contra exposição de dados sensíveis.</span>
             </div>
             <div class="practice-box">
-              <strong>2. Etiqueta na Internet</strong>
+              <strong>Etiqueta na Internet</strong>
               <span>Comunicação respeitosa, checagem de informações antes de compartilhar e crédito ao trabalho alheio.</span>
             </div>
             <div class="practice-box">
-              <strong>3. Plataformas a Favor da Carreira</strong>
+              <strong>Plataformas Profissionais</strong>
               <span>GitHub com projetos reais, portfólio online atualizado e LinkedIn para registrar conquistas e aprendizados.</span>
             </div>
           </div>
@@ -506,22 +486,20 @@
       </section>
 
       <!-- =====================================================
-           ETAPA 5: REGISTRO DAS ATIVIDADES DESENVOLVIDAS (15 PONTOS)
+           PROJETOS & EXPERIÊNCIAS
            ===================================================== -->
-      <section id="etapa-5" class="stage-section no-print" aria-labelledby="h-etapa-5">
+      <section id="projetos" class="stage-section no-print" aria-labelledby="h-projetos">
         <header class="stage-header">
           <div class="stage-title-group">
-            <span class="stage-number">Etapa 5</span>
             <div>
-              <h2 id="h-etapa-5">Registro das Atividades Desenvolvidas</h2>
-              <p class="stage-subtitle">5 evidências reais (projetos digitais com prints + vivências práticas) com explicação do que foi feito e do aprendizado</p>
+              <h2 id="h-projetos">Projetos &amp; Experiências</h2>
+              <p class="stage-subtitle">Aplicações desenvolvidas, iniciativas didáticas e vivências práticas</p>
             </div>
           </div>
-          <span class="points-badge">15 pontos</span>
         </header>
 
         <div class="evidence-list">
-          <!-- Evidência 1 -->
+          <!-- Projeto 1 -->
           <article class="card evidence-card has-media">
             <a
               href="https://bentoxr.github.io/poker-room/"
@@ -534,13 +512,13 @@
             </a>
             <div class="evidence-content">
               <div class="evidence-top">
-                <span class="evidence-tag">Evidência 01 · Projeto Web / PWA</span>
+                <span class="evidence-tag">Projeto Web / PWA</span>
                 <span class="evidence-tech">HTML · CSS · JavaScript</span>
               </div>
               <h3>Poker Room — Aplicação Web Multiplayer</h3>
               <div class="evidence-legend">
-                <p><strong>O que foi feito:</strong> Construção de uma aplicação web instalável (PWA) para jogar Poker Texas Hold'em online, Blackjack 21 e controlar fichas na mesa presencial (sem dinheiro real), com 6 temas visuais, 3 idiomas e suporte a celular e PC, utilizando I.A. com validação criteriosa.</p>
-                <p><strong>O que aprendi:</strong> Organização modular em JavaScript, validação de regras de negócio, adaptação de layout responsivo e controle de qualidade ao produzir projetos reais com apoio de I.A.</p>
+                <p>Desenvolvi uma aplicação web instalável (PWA) para jogar Poker Texas Hold'em online, Blackjack 21 e controlar fichas na mesa presencial (sem dinheiro real), com 6 temas visuais, 3 idiomas e layout adaptado para celular e computador, utilizando Inteligência Artificial com validação criteriosa.</p>
+                <p>Na construção do projeto, aprofundei meus conhecimentos em organização modular com JavaScript, validação de regras de negócio, responsividade e controle de qualidade ao trabalhar com I.A.</p>
               </div>
               <div class="evidence-links">
                 <a class="btn btn-primary btn-sm" href="https://bentoxr.github.io/poker-room/" target="_blank" rel="noopener noreferrer">Abrir projeto ao vivo ↗</a>
@@ -549,7 +527,7 @@
             </div>
           </article>
 
-          <!-- Evidência 2 -->
+          <!-- Projeto 2 -->
           <article class="card evidence-card has-media">
             <a
               href="https://bentoxr.github.io/projetos/front-end/curso-de-ia/"
@@ -562,13 +540,13 @@
             </a>
             <div class="evidence-content">
               <div class="evidence-top">
-                <span class="evidence-tag">Evidência 02 · Didática &amp; Apresentação Web</span>
+                <span class="evidence-tag">Didática &amp; Apresentação Web</span>
                 <span class="evidence-tech">HTML · CSS · JS · Oratória</span>
               </div>
               <h3>Curso de IA — "Inteligência Artificial na Prática"</h3>
               <div class="evidence-legend">
-                <p><strong>O que foi feito:</strong> Planejamento didático e criação de uma apresentação web interativa para um mini-curso prático voltado a estudantes, dividido em 5 módulos (Entender, Usar, Pedir, Criar agentes de prompt e Estudar com I.A.).</p>
-                <p><strong>O que aprendi:</strong> Como transformar temas técnicos em explicações claras e visuais, exercitar a oratória e ensinar o uso crítico e responsável da Inteligência Artificial nos estudos.</p>
+                <p>Estruturei o roteiro didático e criei uma apresentação web interativa para um mini-curso prático voltado a estudantes, dividido em 5 módulos (Entender, Usar, Pedir, Criar agentes de prompt e Estudar com I.A.).</p>
+                <p>Essa iniciativa consolidou minha capacidade de transformar temas técnicos em explicações claras e visuais, exercitando a oratória e incentivando o uso crítico da Inteligência Artificial nos estudos.</p>
               </div>
               <div class="evidence-links">
                 <a class="btn btn-primary btn-sm" href="https://bentoxr.github.io/projetos/front-end/curso-de-ia/" target="_blank" rel="noopener noreferrer">Abrir apresentação ↗</a>
@@ -577,7 +555,7 @@
             </div>
           </article>
 
-          <!-- Evidência 3 -->
+          <!-- Projeto 3 -->
           <article class="card evidence-card has-media">
             <a
               href="https://bentoxr.github.io/projetos/"
@@ -590,13 +568,13 @@
             </a>
             <div class="evidence-content">
               <div class="evidence-top">
-                <span class="evidence-tag">Evidência 03 · Organização &amp; Publicação</span>
+                <span class="evidence-tag">Organização &amp; Publicação</span>
                 <span class="evidence-tech">Git · GitHub Pages · Node.js</span>
               </div>
-              <h3>Vitrine Unificada de Projetos (`bentoXR/projetos`)</h3>
+              <h3>Vitrine Unificada de Projetos — bentoXR/projetos</h3>
               <div class="evidence-legend">
-                <p><strong>O que foi feito:</strong> Centralização dos meus sites front-end e entregas escolares em um único repositório no GitHub, com geração automática de catálogo em JSON e publicação contínua no GitHub Pages.</p>
-                <p><strong>O que aprendi:</strong> Fluxo profissional de versionamento com Git, automação de deploy e organização de portfólio digital acessível por link público.</p>
+                <p>Centralizei meus sites front-end e entregas acadêmicas em um único repositório no GitHub, com geração automática de catálogo em JSON e publicação contínua no GitHub Pages.</p>
+                <p>Com essa arquitetura, consolidei o fluxo profissional de versionamento com Git, automação de deploy e organização de portfólio digital acessível por link público.</p>
               </div>
               <div class="evidence-links">
                 <a class="btn btn-primary btn-sm" href="https://bentoxr.github.io/projetos/" target="_blank" rel="noopener noreferrer">Abrir vitrine ↗</a>
@@ -605,18 +583,18 @@
             </div>
           </article>
 
-          <!-- Evidências 4 e 5 lado a lado -->
+          <!-- Experiências 4 e 5 lado a lado -->
           <div class="evidence-duo">
             <article class="card evidence-card">
               <div class="evidence-content">
                 <div class="evidence-top">
-                  <span class="evidence-tag">Evidência 04 · Vivência Profissional</span>
+                  <span class="evidence-tag">Vivência Profissional</span>
                   <span class="evidence-tech">Palmas — TO</span>
                 </div>
                 <h3>Jovem Aprendiz — CRF-TO</h3>
                 <div class="evidence-legend">
-                  <p><strong>O que foi feito:</strong> Atuação prática no Conselho Regional de Farmácia do Tocantins com rotinas administrativas, organização e conferência de documentos, atualização de planilhas e digitalização de processos.</p>
-                  <p><strong>O que aprendi:</strong> Postura profissional no ambiente corporativo, responsabilidade com prazos, sigilo documental e comunicação clara com a equipe.</p>
+                  <p>Atuação no Conselho Regional de Farmácia do Tocantins com rotinas administrativas, organização e conferência de documentos, atualização de planilhas e digitalização de processos.</p>
+                  <p>A vivência no órgão desenvolveu postura profissional, responsabilidade com prazos, sigilo documental e comunicação clara com a equipe.</p>
                 </div>
               </div>
             </article>
@@ -624,13 +602,13 @@
             <article class="card evidence-card">
               <div class="evidence-content">
                 <div class="evidence-top">
-                  <span class="evidence-tag">Evidência 05 · Prática Técnica</span>
+                  <span class="evidence-tag">Prática Técnica</span>
                   <span class="evidence-tech">Hardware · Software · Redes</span>
                 </div>
-                <h3>Manutenção Geral de T.I. &amp; Estudos de Redes</h3>
+                <h3>Manutenção Geral de T.I. &amp; Redes</h3>
                 <div class="evidence-legend">
-                  <p><strong>O que foi feito:</strong> Diagnóstico de problemas de hardware e software, limpeza preventiva, formatação, configuração de sistemas operacionais e estudos contínuos de Redes de Computadores no IFTO.</p>
-                  <p><strong>O que aprendi:</strong> Raciocínio lógico para identificar e resolver falhas técnicas, atenção aos detalhes e base prática para atuar com suporte e infraestrutura.</p>
+                  <p>Diagnóstico de problemas de hardware e software, limpeza preventiva, formatação, configuração de sistemas operacionais e estudos contínuos de Redes de Computadores no IFTO.</p>
+                  <p>A prática constante fortaleceu o raciocínio lógico para isolar e resolver falhas técnicas, atenção aos detalhes e base sólida para suporte e infraestrutura.</p>
                 </div>
               </div>
             </article>
@@ -639,18 +617,16 @@
       </section>
 
       <!-- =====================================================
-           ETAPA 6: VÍDEO DE APRESENTAÇÃO PROFISSIONAL – PITCH (15 PONTOS)
+           VÍDEO DE APRESENTAÇÃO (PITCH)
            ===================================================== -->
-      <section id="etapa-6" class="stage-section no-print" aria-labelledby="h-etapa-6">
+      <section id="pitch" class="stage-section no-print" aria-labelledby="h-pitch">
         <header class="stage-header">
           <div class="stage-title-group">
-            <span class="stage-number">Etapa 6</span>
             <div>
-              <h2 id="h-etapa-6">Vídeo de Apresentação Profissional (Pitch)</h2>
-              <p class="stage-subtitle">Vídeo curto de 1 a 2 minutos apresentando perfil, qualidades, conquistas e objetivo para o futuro</p>
+              <h2 id="h-pitch">Apresentação em Vídeo (Pitch)</h2>
+              <p class="stage-subtitle">Resumo direto em vídeo sobre minha trajetória, habilidades, projetos e objetivos</p>
             </div>
           </div>
-          <span class="points-badge">15 pontos</span>
         </header>
 
         <div class="pitch-grid">
@@ -659,16 +635,16 @@
           </article>
 
           <aside class="card pitch-aside">
-            <h3>Estrutura &amp; Transcrição do Pitch</h3>
+            <h3>Resumo da Apresentação</h3>
             <ol class="pitch-steps">
-              <li><strong>Abertura:</strong> Nome e 2º ano do EMI em Informática para Internet no IFTO Campus Palmas.</li>
+              <li><strong>Abertura:</strong> Nome e formação no 2º ano do EMI em Informática para Internet no IFTO Campus Palmas.</li>
               <li><strong>Qualidades &amp; Experiência:</strong> Manutenção de computadores, Redes, Web, I.A. com qualidade, didática e vivência como Jovem Aprendiz no CRF-TO.</li>
               <li><strong>Projeto de Destaque:</strong> Aplicativo <em>Poker Room</em> publicado no GitHub (jogos online e controle de mesas presenciais, múltiplos temas e idiomas).</li>
               <li><strong>Futuro:</strong> Estágio em tecnologia, conclusão do curso técnico e graduação na área.</li>
             </ol>
 
             <button type="button" class="btn btn-outline btn-sm" id="toggle-script-btn" aria-expanded="false">
-              Ver transcrição completa da fala
+              Ver transcrição completa
             </button>
 
             <div class="full-script" id="full-script-box" hidden>
@@ -681,18 +657,11 @@
         </div>
       </section>
 
-      <!-- Rodapé + Checklist da Atividade -->
+      <!-- Rodapé -->
       <footer class="site-footer card no-print">
-        <div class="footer-checklist">
-          <strong>Checklist da Entrega:</strong>
-          <span>✓ Visual limpo e legível</span>
-          <span>✓ Ortografia revisada</span>
-          <span>✓ 6 etapas organizadas (80 pts)</span>
-          <span>✓ Currículo pronto para 1 pág. A4</span>
-        </div>
         <div class="footer-bottom">
-          <span><strong>Bento Rocha</strong> · IFTO Campus Palmas · Projeto de Vida / Mundo do Trabalho</span>
-          <a href="#etapa-1">Voltar ao topo ↑</a>
+          <span><strong>Bento Rocha</strong> · Palmas — TO · IFTO Campus Palmas</span>
+          <a href="#sobre">Voltar ao topo ↑</a>
         </div>
       </footer>
     </main>

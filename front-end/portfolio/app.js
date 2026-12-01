@@ -88,8 +88,8 @@ function renderPitchSection() {
     const posterAttr = PROFILE_CONFIG.pitchPosterUrl ? ` poster="${PROFILE_CONFIG.pitchPosterUrl}"` : "";
     container.innerHTML = `
       <div class="pitch-player-head">
-        <h3>Vídeo de Apresentação — Bento Rocha</h3>
-        <span class="evidence-tech">MP4 · 720p · Acesso Público</span>
+        <h3>Apresentação em Vídeo — Bento Rocha</h3>
+        <span class="evidence-tech">MP4 · 720p</span>
       </div>
       <div class="pitch-video-stage">
         <video
@@ -224,19 +224,19 @@ function setupScriptToggle() {
     if (isHidden) {
       box.removeAttribute("hidden");
       btn.setAttribute("aria-expanded", "true");
-      btn.textContent = "Ocultar texto completo";
+      btn.textContent = "Ocultar transcrição";
     } else {
       box.setAttribute("hidden", "");
       btn.setAttribute("aria-expanded", "false");
-      btn.textContent = "Ver texto completo da fala";
+      btn.textContent = "Ver transcrição completa";
     }
   });
 }
 
 function setupActiveNavHighlight() {
   const navLinks = Array.from(document.querySelectorAll(".nav-link"));
-  const stageIds = ["etapa-1", "etapa-2", "etapa-3", "etapa-4", "etapa-5", "etapa-6"];
-  const sections = stageIds.map((id) => document.getElementById(id)).filter(Boolean);
+  const sectionIds = ["sobre", "curriculo", "pdi", "presenca-digital", "projetos", "pitch"];
+  const sections = sectionIds.map((id) => document.getElementById(id)).filter(Boolean);
 
   if (!("IntersectionObserver" in window) || sections.length === 0) return;
 
